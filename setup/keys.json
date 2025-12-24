@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1766568186397,
+    "name": "Test Key",
+    "key": "chaldea_765c98ac5f94e891eaaa3278484a0075a5bb1eb4f6dce4b54af70660ba38536f",
+    "createdAt": "2025-12-24T09:23:06.397Z",
+    "lastUsed": null
+  },
+  {
+    "id": 1766570907258,
+    "name": "Sius",
+    "key": "chaldea_76bfd1d18fab9982156d3e934766606d144c3a6d48fda54b190c09c1b4477910",
+    "createdAt": "2025-12-24T10:08:27.258Z",
+    "lastUsed": null
+  },
+  {
+    "id": 1766572015495,
+    "name": "Test",
+    "key": "APICODECS-04E52BD45E578B04D1A9",
+    "createdAt": "2025-12-24T10:26:55.495Z",
+    "lastUsed": null,
+    "ip": "127.0.0.1"
+  }
+]
